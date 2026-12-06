@@ -5,11 +5,11 @@ docker stats for a bit. I saw a few odd leftover python processes after I stoppe
 the requests. Every so often I get mangled names back or see a JSON parse error
 while I'm waiting for a response.
 
-Example lines for my notes:
+log lines 
 
 ```text
 POST /process timed out after 10000ms
-docker stats  legacy-bridge  389.7MiB / 512MiB
+docker stats  crash-bridge  389.7MiB / 512MiB
 response details excerpt: 🚲🚲��🚲
 SyntaxError: Unexpected end of JSON input
 ```
